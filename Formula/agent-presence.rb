@@ -7,19 +7,19 @@ class AgentPresence < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.4.1/agent-presence-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "9c512932bb8c23b7319c126b7f218e457e0be1d6b73dfc454c79224d514489cd"
+      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.5.0/agent-presence-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "32d5efaa27667412618158513e6fd226e2358bc0740367198db59063371d5590"
     end
     on_intel do
-      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.4.1/agent-presence-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "817dd8dedf670606855ac5823a9d0be65856f31e6b00e1d9d8af6cf761c6c2be"
+      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.5.0/agent-presence-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "913c4ebc0a726a3718e10e56f0ef83e3124054b35507f219dd4bddfd5b4fe91c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.4.1/agent-presence-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "049d6bdfd64f29a6138bc711126fbc774c74bec4b17e92ad3908427a38c1f8c9"
+      url "https://github.com/jx-grxf/agent-presence/releases/download/v0.5.0/agent-presence-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "db4c869b5a26521c2de6d925a33d6f0e7938fd4944ed5e7a0f561062d643ab92"
     end
   end
 
