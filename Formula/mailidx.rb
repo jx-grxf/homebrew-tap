@@ -1,9 +1,9 @@
 class Mailidx < Formula
   desc "Fast Apple Mail MCP server that reads Mail's own index"
   homepage "https://github.com/jx-grxf/mailidx"
-  url "https://github.com/jx-grxf/mailidx/releases/download/v0.4.0/mailidx-macos-universal.tar.gz"
-  version "0.4.0"
-  sha256 "261ecd7ad9effdbe3bdb2558972c286de8f38be94f4c67de769ecbd5bbae0878"
+  url "https://github.com/jx-grxf/mailidx/releases/download/v0.4.1/mailidx-macos-universal.tar.gz"
+  version "0.4.1"
+  sha256 "786ff16035eab484a981e4782662c8e1baf921fa3ac48784d8ef8424869e7008"
   license "MIT"
 
   depends_on :macos
