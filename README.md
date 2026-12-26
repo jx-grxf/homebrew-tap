@@ -12,6 +12,7 @@ brew install --cask jx-grxf/tap/dysonbar
 | Formula | What |
 |---|---|
 | [`agent-presence`](Formula/agent-presence.rb) | [Discord Rich Presence for Claude Code and Codex](https://github.com/jx-grxf/agent-presence) |
+| [`mailidx`](Formula/mailidx.rb) | [Apple Mail MCP server for Claude, Codex and other clients](https://github.com/jx-grxf/mailidx) |
 | [`dysonbar`](Casks/dysonbar.rb) (cask) | [Menu bar app for Dyson air purifiers](https://github.com/jx-grxf/DysonBar) |
 
 Formulae here are generated on release and pushed automatically. Edit them in the source
